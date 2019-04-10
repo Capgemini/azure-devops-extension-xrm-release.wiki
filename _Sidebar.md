@@ -1,5 +1,5 @@
 [[Home]]
 
-[[Setup]]
+[[Installation]]
 
 [[Usage]]

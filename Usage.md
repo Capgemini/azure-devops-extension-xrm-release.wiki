@@ -1,11 +1,11 @@
-After installing, navigate to a new or existing Azure DevOps release pipeline, from there any of the following tasks should be available to be added and configured.
+After installing, navigate to a new or existing Azure DevOps release pipeline, from there the following tasks should be available to be added and configured.
 
 ## Dynamics 365: PackageDeployer Deployment
-Package deployer deployment using embeded powershell scripts.
+Package deployer deployment using embeded PowerShell scripts.
 
 ### Variables
 
-!
+![packagedeployerdeployment.png](./.attachments/packagedeployerdeployment.png)
 
 Name | Description
 --- | ---
@@ -22,7 +22,7 @@ Validates succesful deployment by checking that solution version numbers are cor
 
 ### Variables
 
-!
+![packagedeployerdeploymentvalidator.png](./.attachments/packagedeployerdeploymentvalidator.png)
 
 Name | Description
 --- | ---
@@ -34,7 +34,7 @@ Dynamics 365 Data Exporter using Capgemini.Xrm.DataMigration Engine.
 
 ### Variables
 
-!
+![dataexporter.png](./.attachments/dataexporter.png)
 
 Name | Description
 --- | ---
@@ -53,7 +53,7 @@ Dynamics 365 Data Importer using Capgemini.Xrm.DataMigration Engine.
 
 ### Variables
 
-!
+![dataimporter.png](./.attachments/dataimporter.png)
 
 Name | Description
 --- | ---
@@ -75,7 +75,7 @@ Delete Dynamics 365 Solution.
 
 ### Variables
 
-!
+![deletesolution.png](./.attachments/deletesolution.png)
 
 Name | Description
 --- | ---
@@ -87,7 +87,7 @@ Deploy Dynamics 365 Solution managed or unmanaged using async import operation.
 
 ### Variables
 
-!
+![deploysolution.png](./.attachments/deploysolution.png)
 
 Name | Description
 --- | ---
@@ -106,7 +106,7 @@ Dynamics 365 Audit Report Generator.
 
 ### Variables
 
-!
+![auditreportgenerator.png](./.attachments/auditreportgenerator.png)
 
 Name | Description
 --- | ---
@@ -125,7 +125,7 @@ Imports Word Templates to Dynamics 365 using PackageDeployer config file.
 
 ### Variables
 
-!
+![packagedeployerimportwordtemplates.png](./.attachments/packagedeployerimportwordtemplates.png)
 
 Name | Description
 --- | ---
@@ -137,7 +137,7 @@ Publish All Customizations in the Dynamics 365 instance.
 
 ### Variables
 
-!
+![publishallcustomizations.png](./.attachments/publishallcustomizations.png)
 
 Name | Description
 --- | ---
@@ -148,7 +148,7 @@ Activates or Deactivates Dynamics 365 processes based on the PackageDeployer con
 
 ### Variables
 
-!
+![packagedeployeractivatedeactivateprocesses.png](./.attachments/packagedeployeractivatedeactivateprocesses.png)
 
 Name | Description
 --- | ---
@@ -160,7 +160,7 @@ Enables or disables SLAs based on the PackageDeployer config.
 
 ### Variables
 
-!
+![packagedeployerenabledisablesla.png](./.attachments/packagedeployerenabledisablesla.png)
 
 Name | Description
 --- | ---

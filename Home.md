@@ -4,7 +4,7 @@
 
 * [Home](./Home)
     * [Description](#Description)
-* [Setup](./Setup)
+* [Installation](./Installation)
 * [Usage](./Usage)
     * [Dynamics 365: PackageDeployer Deployment](./Usage#Dynamics-365-PackageDeployer-Deployment)
     * [Dynamics 365: PackageDeployer Deployment Validator](./Usage#Dynamics-365-PackageDeployer-Deployment-Validator)
@@ -20,7 +20,7 @@
 
 ## Description
 
-Azure.DevOps.Extension.Xrm.Release provides tasks for use in Azure DevOps release pipelines. These tasks enable a Continuous Deployment pipeline to be created for Dynamics 365.
+The Azure.DevOps.Extension.Xrm.Release extension provides tasks for use in Azure DevOps release pipelines. These tasks enable a Continuous Deployment pipeline to be created for Dynamics 365.
 
 ### Tasks
 
