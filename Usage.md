@@ -102,7 +102,7 @@ Publish Changes | Flag that determins whether the changes will be published afte
 Activate Workflows | Flag that determines whether all workflows in the solution should be activated after the import is completed.
 
 ## Dynamics 365: Audit Report Generator
-Dynamics 365 Audit Report Generator.
+Generates detailed reports on components within a Dynamics 365 instance.
 
 ### Variables
 
